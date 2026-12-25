@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36833644/README.md)
 # Reactivities
 
 A social events app where people can create activities, join them, and discuss them in real time. Built with ASP.NET Core and React.
